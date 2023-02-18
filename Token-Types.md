@@ -11,4 +11,5 @@ For authentication and authorization, a token is a digital object that contains 
 
 ![image](https://user-images.githubusercontent.com/69865283/219849045-9f886558-3af3-49d6-acb8-dfd1959b6d9b.png)
 
+![image](https://user-images.githubusercontent.com/69865283/219849898-a1a9fd8b-88fa-4146-a728-cab0b20c7ec8.png)
 
