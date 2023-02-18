@@ -115,6 +115,10 @@ So basically the server gets the token and tries to calculate the hash of (heade
 ![image](https://user-images.githubusercontent.com/69865283/219847757-2f37a20d-815f-4cbd-865c-e2e49ba5fab7.png)
 
 
+# Client side storage
+
+![image](https://user-images.githubusercontent.com/69865283/219854742-66c36425-5e53-440b-a2cb-af59567a2e97.png)
+
 
 
 
