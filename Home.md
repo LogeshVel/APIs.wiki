@@ -34,6 +34,13 @@ Based on the requirement the session timeout will happen.
 ![image](https://user-images.githubusercontent.com/69865283/219844585-6579f18a-c4c6-4821-8593-b5f2bb499362.png)
 
 
+![image](https://user-images.githubusercontent.com/69865283/219845401-bdd9bde9-129d-4ac0-ab1f-7daa8ce2b247.png)
+
+**Drawback of the session based auth is that if we have multiple servers of the same app but the differnt server serves the different services we need to establish the session on each server in the same app. Since the session is stored on the same server to which we authenticate. we can also make all the servers to store and look into the same db to share the session.**
+
+![image](https://user-images.githubusercontent.com/69865283/219846982-eb0dab0e-751d-4f66-9f21-a6ff837c6365.png)
+
+
 # Token
 
 ## Token based authentication
@@ -59,4 +66,48 @@ OAuth is the perfect example.
 # JWT Token
 
 Is for authorization. Once the user is authenticated the server will send the JWT token back to the client to be used in the subsequent requests.
+
+**Server doesn't stores anything, it just verifies the token. The Session based auth the server stores the users info in the memory but in the token based the user information is stored in the JWT token itself.**
+
+![image](https://user-images.githubusercontent.com/69865283/219845478-9973c3f2-05df-46d9-835d-c1fef36990ea.png)
+
+JWT Token has 3 sections
+
+- Header
+
+- Payload
+
+- Verification part (Hash)
+
+
+The Header has some info about the verification part
+
+
+The Payload has the actual information of the user and the token expiration or issued timestamp
+
+The Verification part is actually the main part where the above two parts + server secret is hashed and sent it to the client.
+
+
+So when ever the token header or payload is tampered the hash wont match and even if the attacker tries to match the hash (verification section) they need to know the secret to match tampered data with hash.
+
+So basically the server gets the token and tries to calculate the hash of (header + payload + secret) and then validates the calculated hash with the client provided hash.
+
+![image](https://user-images.githubusercontent.com/69865283/219847757-2f37a20d-815f-4cbd-865c-e2e49ba5fab7.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
