@@ -77,7 +77,7 @@ JWT Token has 3 sections
 
 - Payload
 
-- Verification part (Hash)
+- Signature (Hash)
 
 
 The Header has some info about the verification part
@@ -86,6 +86,26 @@ The Header has some info about the verification part
 The Payload has the actual information of the user and the token expiration or issued timestamp
 
 The Verification part is actually the main part where the above two parts + server secret is hashed and sent it to the client.
+
+
+![image](https://user-images.githubusercontent.com/69865283/219848028-c7e7c8a2-3bc3-4cc9-b56e-82cd75dde171.png)
+
+![image](https://user-images.githubusercontent.com/69865283/219848053-ee3593ea-1e85-46e3-9720-f2a6d540cae6.png)
+
+![image](https://user-images.githubusercontent.com/69865283/219848069-cec1eec9-123a-4b88-b0e3-c6e6a228f3cc.png)
+
+![image](https://user-images.githubusercontent.com/69865283/219848163-eb831b52-b43c-4c04-972a-7d510e536dfd.png)
+
+![image](https://user-images.githubusercontent.com/69865283/219848205-d9386b6f-d3f1-4342-92f0-e40847c2d49b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/219848802-f3c5c68f-c2a6-4a6f-ac3c-00fee5dec4d5.png)
+
+![image](https://user-images.githubusercontent.com/69865283/219848820-c0e60717-2567-449f-a167-96c025a45e2a.png)
+
+![image](https://user-images.githubusercontent.com/69865283/219848826-89391481-32c1-4571-89d2-2668c9ea095b.png)
+
+
+
 
 
 So when ever the token header or payload is tampered the hash wont match and even if the attacker tries to match the hash (verification section) they need to know the secret to match tampered data with hash.
