@@ -1,5 +1,7 @@
 # Cookies
 
+[Cookies notes](https://www.cookieyes.com/blog/session-cookies/)
+
 HTTP cookies are small blocks of data created by a web server while a user is browsing a website and placed on the user's computer or other device by the user's web browser. Cookies are placed on the device used to access a website, and more than one cookie may be placed on a user's device during a session.
 
 ![image](https://user-images.githubusercontent.com/69865283/218623494-90a61ae0-af50-42a7-937a-621dbc29d807.png)
